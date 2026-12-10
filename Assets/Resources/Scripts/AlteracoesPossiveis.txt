@@ -1,0 +1,38 @@
+Mudanças no jogo, correção de bugs e futuras features:
+Vou descrever o problema, dar-lhe uma categoria e ciar uma escala de urgência (nível de urgência se o jogo estivesse publicado).
+
+- Quando o jogador dá alt + F4 o jogo fecha, salva e fica a correr em segundo plano. 
+	Categoria: Bug
+	Urgência : 2/10
+
+- A animação do cadeado não funciona corretamente.
+	Categoria: Bug
+	Urgência : 3/10
+
+- Butão de reset, criar um botão que apague o progresso.
+	Categoria: Feature
+	Urgência : 5/10
+
+- Mudar os ícones no inventário, colocar os itens em um quadrado, para se notar mais quando são selecionados.
+	Categoria: Feature
+	Urgência : 7/10
+
+- Adicionar uma cutscene no início do jogo, para dar mais contexto à história.
+	Categoria: Feature
+	Urgência : 8/10
+
+- Mudar o final da porta, para que ao abrir haja uma animação da porta a abrir-se (cutscene) e mostre o corredor.
+	Categoria: Feature
+	Urgência : 9/10)
+
+
+Sugestões de melhorias: Feedback dos jogadores que testaram a ultima versão do jogo.
+
+- Mudar as legendas para algo mais visivel e com mais contraste.
+	Categoria: Feature
+	Urgência : 4/10
+
+- Colocar o menu "mais profissional" e com mais opções.
+	Categoria: Feature
+	Urgência : 6/10
+	
